@@ -1,0 +1,17 @@
+[project]
+name = "clasificador-trabajos-v2"
+version = "0.2.0"
+description = "Convocatorias de empleo público de Andalucía (BOE) clasificadas por plaza con un LLM local"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["web"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
