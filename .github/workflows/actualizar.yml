@@ -1,0 +1,77 @@
+name: Actualizar convocatorias
+
+# Cada día de lunes a sábado (hay BOE) a las 05:30 UTC: descarga lo nuevo del BOE, lo clasifica con un LLM
+# que corre en la propia máquina de GitHub (sin GPU, sin servicios de pago) y guarda los datos de la web.
+on:
+  schedule:
+    - cron: "30 5 * * 1-6"
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días hacia atrás (0 = desde el último guardado)"
+        default: "0"
+      limite:
+        description: "Máximo de anuncios nuevos (0 = sin límite)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+env:
+  OLLAMA_MODEL: hf.co/Qwen/Qwen2.5-3B-Instruct-GGUF:Q4_K_M
+  OLLAMA_MODELS: /home/runner/.ollama/models
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - run: pip install -r backend/requirements.txt
+
+      - name: Instalar Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama || true
+
+      - name: Caché del modelo (≈2 GB, para no descargarlo cada día)
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/.ollama/models
+          key: ollama-${{ env.OLLAMA_MODEL }}
+
+      - name: Arrancar Ollama y descargar el modelo
+        run: |
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf localhost:11434/api/version && break; sleep 1; done
+          ollama pull "$OLLAMA_MODEL"
+
+      - name: Descargar y clasificar
+        run: |
+          python backend/scripts/actualizar.py \
+            --dias "${{ github.event.inputs.dias || '0' }}" \
+            --limite "${{ github.event.inputs.limite || '0' }}"
+
+      - name: Guardar los datos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/web
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Datos: actualización del $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

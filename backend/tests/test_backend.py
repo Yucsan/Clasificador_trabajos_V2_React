@@ -128,3 +128,35 @@ def test_conjunto_de_validacion_cumple_el_esquema_y_las_reglas():
         plazas_llm = [{k: v for k, v in p.items() if k != "numero"} for p in e["plazas"]]
         Anuncio.model_validate({"tipo_anuncio": e["tipo_anuncio"], "plazas": plazas_llm}, context={"texto": f["texto"]})
         assert numeros_de_plazas(f["texto"], [p["nombre"] for p in e["plazas"]]) == [p["numero"] for p in e["plazas"]]
+
+
+# --- pipeline ---
+
+ANUNCIO = {
+    "id": "BOE-A-2026-00001",
+    "fecha": "2026-12-02",
+    "titulo": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Utrera (Sevilla), referente a la",
+    "texto": TEXTO,
+}
+
+
+def test_procesar_une_reglas_e_ia():
+    from clasificador.pipeline import procesar
+
+    crudo = respuesta_json(plazas=[plaza(nombre="Arquitecto/a", categoria="tecnico"), plaza(nombre="Peón de Limpieza")])
+    r = procesar(ANUNCIO, Clasificador(LLMFalso([crudo])))
+    assert r["clasificado"] is True
+    assert r["municipio"] == "Utrera" and r["provincia"] == "Sevilla"
+    assert r["fin_plazo_estimado"] == "2027-01-04"
+    assert [p["numero"] for p in r["plazas"]] == [1, 2]
+    assert r["url_html"].endswith("BOE-A-2026-00001")
+
+
+def test_procesar_si_la_ia_falla_guarda_el_anuncio_pendiente():
+    from clasificador.pipeline import pendiente, procesar
+
+    r = procesar(ANUNCIO, Clasificador(LLMFalso(["basura"]), max_intentos=1))
+    assert r["clasificado"] is False and r["plazas"] == [] and r["intentos"] == 1
+    assert r["municipio"] == "Utrera"  # las reglas no dependen de la IA
+    assert pendiente(r)
+    assert not pendiente(r | {"intentos": 3})
