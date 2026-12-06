@@ -20,7 +20,7 @@ class LLM(Protocol):
 
 
 class OllamaLLM:
-    def __init__(self, modelo: str, url: str = "http://localhost:11434", timeout: float = 180.0) -> None:
+    def __init__(self, modelo: str, url: str = "http://localhost:11434", timeout: float = 300.0) -> None:
         self.nombre = modelo
         self._cliente = httpx.Client(base_url=url, timeout=timeout)
 
@@ -33,7 +33,8 @@ class OllamaLLM:
                 # Salida estructurada: Ollama restringe la generación al JSON Schema de Pydantic.
                 "format": Anuncio.model_json_schema(),
                 "stream": False,
-                "options": {"temperature": 0, "num_ctx": 8192},
+                # num_predict corta respuestas desbocadas (30 plazas caben de sobra en 3000 tokens).
+                "options": {"temperature": 0, "num_ctx": 8192, "num_predict": 3000},
             },
         )
         r.raise_for_status()

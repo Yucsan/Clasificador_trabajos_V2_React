@@ -162,6 +162,18 @@ def test_procesar_si_la_ia_falla_guarda_el_anuncio_pendiente():
     assert not pendiente(r | {"intentos": 3})
 
 
+def test_procesar_si_la_ia_tarda_demasiado_no_rompe_el_proceso():
+    import httpx
+    from clasificador.pipeline import pendiente, procesar
+
+    def lento(sistema, usuario):
+        raise httpx.ReadTimeout("timed out")
+
+    r = procesar(ANUNCIO, Clasificador(LLMFalso(lento)), intentos_previos=1)
+    assert r["clasificado"] is False and r["intentos"] == 2 and "tardó" in r["error"]
+    assert pendiente(r)
+
+
 @pytest.mark.parametrize("crudo", ["plaza de Peón de Limpieza", "Puesto de Peón de Limpieza", "Peón de Limpieza"])
 def test_se_quita_el_prefijo_plaza_de(crudo):
     r = Clasificador(LLMFalso([respuesta_json(plazas=[plaza(nombre=crudo)])])).clasificar(TEXTO)

@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from datetime import date
 
+import httpx
+
 from clasificador.clasificador import ClasificacionInvalida, Clasificador
 from clasificador.reglas import enlaces, fin_de_plazo, numeros_de_plazas, organismo, plazo
 
@@ -34,17 +36,24 @@ def procesar(anuncio: dict, clasificador: Clasificador, intentos_previos: int = 
     try:
         r = clasificador.clasificar(anuncio["texto"], anuncio["titulo"])
     except ClasificacionInvalida as e:
-        return registro | {
-            "clasificado": False,
-            "tipo_anuncio": None,
-            "plazas": [],
-            "error": "; ".join(e.errores)[:500],
-            "intentos": intentos_previos + 1,
-        }
+        return registro | _sin_clasificar("; ".join(e.errores), intentos_previos)
+    except httpx.TimeoutException:
+        # Anuncios muy largos pueden pasar del tiempo máximo en la CPU de GitHub: se reintenta otro día.
+        return registro | _sin_clasificar("la IA tardó demasiado", intentos_previos)
     plazas = [p.model_dump() for p in r.anuncio.plazas]
     for p, n in zip(plazas, numeros_de_plazas(anuncio["texto"], [p["nombre"] for p in plazas]), strict=True):
         p["numero"] = n
     return registro | {"clasificado": True, "tipo_anuncio": r.anuncio.tipo_anuncio, "plazas": plazas}
+
+
+def _sin_clasificar(error: str, intentos_previos: int) -> dict:
+    return {
+        "clasificado": False,
+        "tipo_anuncio": None,
+        "plazas": [],
+        "error": error[:500],
+        "intentos": intentos_previos + 1,
+    }
 
 
 def pendiente(registro: dict) -> bool:

@@ -43,8 +43,8 @@ def main() -> None:
     args = ap.parse_args()
 
     args.salida.mkdir(parents=True, exist_ok=True)
-    ruta_datos, ruta_textos = args.salida / "convocatorias.json", args.salida / "textos.jsonl"
-    registros: dict[str, dict] = {r["id"]: r for r in cargar_json(ruta_datos, [])}
+    ruta_textos = args.salida / "textos.jsonl"
+    registros: dict[str, dict] = {r["id"]: r for r in cargar_json(args.salida / "convocatorias.json", [])}
     textos: dict[str, dict] = {}
     if ruta_textos.exists():
         for linea in ruta_textos.read_text(encoding="utf-8").splitlines():
@@ -74,21 +74,29 @@ def main() -> None:
         for a in sorted(textos.values(), key=lambda x: (x["fecha"], x["id"])):
             f.write(json.dumps(a, ensure_ascii=False) + "\n")
 
-    # 2. Clasificar lo nuevo y lo que quedó pendiente
+    # 2. Clasificar lo nuevo y lo que quedó pendiente (guardando cada 10 para no perder trabajo si algo falla)
     por_hacer = nuevos + [i for i, r in registros.items() if pendiente(r) and i not in nuevos]
     print(f"Anuncios nuevos: {len(nuevos)}. A clasificar: {len(por_hacer)}", flush=True)
     clasificador = Clasificador(OllamaLLM(MODELO, args.url), prompt=PROMPT)
     inicio = time.perf_counter()
-    for k, ident in enumerate(por_hacer, 1):
-        previos = registros.get(ident, {}).get("intentos", 0)
-        registros[ident] = procesar(textos[ident], clasificador, previos)
-        r = registros[ident]
-        estado = f"{len(r['plazas'])} plazas" if r["clasificado"] else "SIN CLASIFICAR"
-        print(f"  {k}/{len(por_hacer)} {ident} {r.get('municipio') or r.get('organismo')}: {estado}", flush=True)
+    try:
+        for k, ident in enumerate(por_hacer, 1):
+            previos = registros.get(ident, {}).get("intentos", 0)
+            registros[ident] = procesar(textos[ident], clasificador, previos)
+            r = registros[ident]
+            estado = f"{len(r['plazas'])} plazas" if r["clasificado"] else f"SIN CLASIFICAR ({r['error'][:80]})"
+            print(f"  {k}/{len(por_hacer)} {ident} {r.get('municipio') or r.get('organismo')}: {estado}", flush=True)
+            if k % 10 == 0:
+                guardar(args.salida, registros, round(time.perf_counter() - inicio))
+    finally:
+        meta = guardar(args.salida, registros, round(time.perf_counter() - inicio))
+    print(json.dumps(meta, ensure_ascii=False))
 
-    # 3. Guardar
+
+def guardar(salida: Path, registros: dict[str, dict], segundos: int) -> dict:
+    """Escribe convocatorias.json y meta.json (solo anuncios ya clasificados o pendientes, nunca a medias)."""
     ordenados = sorted(registros.values(), key=lambda r: (r["fecha"], r["id"]), reverse=True)
-    ruta_datos.write_text(json.dumps(ordenados, ensure_ascii=False, indent=1), encoding="utf-8")
+    (salida / "convocatorias.json").write_text(json.dumps(ordenados, ensure_ascii=False, indent=1), encoding="utf-8")
     meta = {
         "actualizado": datetime.now(UTC).isoformat(timespec="seconds"),
         "modelo": MODELO,
@@ -97,10 +105,10 @@ def main() -> None:
         "plazas": sum(len(r["plazas"]) for r in ordenados),
         "sin_clasificar": sum(not r["clasificado"] for r in ordenados),
         "desde": min((r["fecha"] for r in ordenados), default=None),
-        "segundos_clasificando": round(time.perf_counter() - inicio),
+        "segundos_clasificando": segundos,
     }
-    (args.salida / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps(meta, ensure_ascii=False))
+    (salida / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    return meta
 
 
 if __name__ == "__main__":
