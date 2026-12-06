@@ -49,7 +49,40 @@ entender el texto: separar las plazas y clasificarlas. En las primeras pruebas l
 
 ## Resultados
 
-RESULTADOS_AQUI
+Evaluación con los 80 anuncios etiquetados a mano (114 plazas), Qwen2.5 3B (Q4_K_M) en CPU, prompt `p1`.
+Cada ejecución queda registrada en [`experimentos/experimentos.csv`](experimentos/experimentos.csv) con su commit.
+
+| Métrica | Primera versión | Con la reparación de "plaza de" |
+|---|---|---|
+| Anuncios perfectos (todo bien) | 57,5 % | **62,5 %** |
+| Tipo de anuncio | 93,8 % | **97,5 %** |
+| Plazas encontradas (recall) | 94,7 % | **97,4 %** |
+| Plazas correctas (precisión) | 96,4 % | **96,5 %** |
+| Categoría de la plaza | 67,5 % | **71,1 %** |
+| Sistema (oposición, concurso…) | 83,3 % | **86,0 %** |
+| Turno (libre, promoción interna…) | 80,7 % | **83,3 %** |
+| Funcionario / laboral | 94,7 % | **97,4 %** |
+| "Puedo presentarme": precisión / recall | 100 % / 86,5 % | **100 % / 90,4 %** |
+| Anuncios sin clasificar (guardrail) | 5,0 % | **1,3 %** |
+| Tiempo por anuncio (portátil sin GPU) | 13,5 s | **12,8 s** |
+
+**Cómo leerlo.** Lo más importante para quien busca trabajo es "puedo presentarme": cuando la web dice que
+una plaza es de turno libre, acierta el 100 % de las veces (no te manda a plazas de promoción interna); se
+le escapa 1 de cada 10. La categoría es lo más flojo: el modelo confunde "técnico" con "administrativo"
+cuando el anuncio habla de la "escala de Administración General".
+
+**Qué se aprendió:**
+
+- **Reglas para lo que el BOE escribe siempre igual.** El LLM ponía casi siempre "1 plaza"; las reglas
+  aciertan el número en las 114 plazas.
+- **Reparar en el guardrail, sin relajarlo.** El 5 % de anuncios sin clasificar venía de que la IA copiaba
+  "plaza de Policía Local" en vez de "Policía Local". Ahora se quita ese prefijo solo si así el nombre sí
+  aparece en el texto: nunca se acepta un nombre inventado.
+- **Ejemplos en el prompt, con cuidado.** En la V1, añadir ejemplos inventados empeoró los resultados
+  reales (el modelo generalizaba de más); por eso `p1` no lleva ejemplos.
+- **En producción, un anuncio lento no puede tumbar el proceso.** En la primera carga, un anuncio muy largo
+  pasó del tiempo máximo en la CPU de GitHub. Ahora se guarda como "sin clasificar", se reintenta otro día
+  y el progreso se guarda cada 10 anuncios.
 
 ## Estructura
 
