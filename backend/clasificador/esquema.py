@@ -32,6 +32,7 @@ Personal = Literal["funcionario", "laboral", "no_consta"]
 
 CAMPOS_PLAZA = ("categoria", "sistema", "acceso", "personal")
 MAX_PLAZAS = 30
+_PREFIJO = re.compile(r"^(?:\w+ )?(?:plazas?|puestos?) de ", re.IGNORECASE)
 
 
 def normalizar(texto: str) -> str:
@@ -52,11 +53,23 @@ class Plaza(BaseModel):
     @field_validator("nombre")
     @classmethod
     def nombre_debe_aparecer_en_el_texto(cls, valor: str, info: ValidationInfo) -> str:
-        """Guardrail anti-alucinación: la plaza citada tiene que estar en el anuncio."""
+        """Guardrail anti-alucinación: la plaza citada tiene que estar en el anuncio.
+
+        Reparación: la IA a veces copia "plaza de Policía Local" en vez de "Policía Local" (invalidó el 5 % de
+        los anuncios en la primera evaluación). Si el nombre no aparece tal cual pero sí sin ese prefijo, se
+        acepta sin el prefijo. Nunca se acepta un nombre que no esté en el texto.
+        """
+        valor = valor.strip()
         texto = (info.context or {}).get("texto")
-        if texto is not None and normalizar(valor) not in normalizar(texto):
-            raise ValueError(f"la plaza '{valor}' no aparece en el texto del anuncio")
-        return valor
+        if texto is None:
+            return valor
+        t = normalizar(texto)
+        if normalizar(valor) in t:
+            return valor
+        sin_prefijo = _PREFIJO.sub("", valor)
+        if sin_prefijo != valor and len(sin_prefijo) >= 2 and normalizar(sin_prefijo) in t:
+            return sin_prefijo
+        raise ValueError(f"la plaza '{valor}' no aparece en el texto del anuncio")
 
     def etiquetas(self) -> dict[str, str]:
         return {c: getattr(self, c) for c in CAMPOS_PLAZA}
