@@ -1,0 +1,130 @@
+[
+ {
+  "id": "BOE-A-2026-24648",
+  "fecha": "2026-11-24",
+  "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Villamartín (Cádiz), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Villamartín",
+  "municipio": "Villamartín",
+  "provincia": "Cádiz",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24648",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-23",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "cocinero/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24552",
+  "fecha": "2026-11-23",
+  "titulo": "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Villanueva del Arzobispo (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Villanueva del Arzobispo",
+  "municipio": "Villanueva del Arzobispo",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24552",
+  "plazo_dias": 10,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-07",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a de Empleo",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24547",
+  "fecha": "2026-11-23",
+  "titulo": "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Alhendín (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Alhendín",
+  "municipio": "Alhendín",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24547",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-22",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Administrativo/a área de Recursos Humanos",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24546",
+  "fecha": "2026-11-23",
+  "titulo": "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Villa del Río (Córdoba), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Villa del Río",
+  "municipio": "Villa del Río",
+  "provincia": "Córdoba",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24546",
+  "plazo_dias": 10,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-07",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Gestor/a Deportivo/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24542",
+  "fecha": "2026-11-23",
+  "titulo": "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Hinojos (Huelva), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Hinojos",
+  "municipio": "Hinojos",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24542",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-22",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Adjunto/a Técnico/a Coordinador/a de Deporte",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   },
+   {
+    "nombre": "Peón/a de Servicios Múltiples",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 6
+   }
+  ]
+ }
+]
