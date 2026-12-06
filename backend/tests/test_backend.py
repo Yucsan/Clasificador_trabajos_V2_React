@@ -162,7 +162,7 @@ def test_procesar_si_la_ia_falla_guarda_el_anuncio_pendiente():
     assert not pendiente(r | {"intentos": 3})
 
 
-@pytest.mark.parametrize("crudo", ["plaza de Peón de Limpieza", "plazas de Peón de Limpieza", "Peón de Limpieza"])
+@pytest.mark.parametrize("crudo", ["plaza de Peón de Limpieza", "Puesto de Peón de Limpieza", "Peón de Limpieza"])
 def test_se_quita_el_prefijo_plaza_de(crudo):
     r = Clasificador(LLMFalso([respuesta_json(plazas=[plaza(nombre=crudo)])])).clasificar(TEXTO)
     assert r.anuncio.plazas[0].nombre == "Peón de Limpieza"
