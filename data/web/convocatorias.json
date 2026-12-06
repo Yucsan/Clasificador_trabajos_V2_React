@@ -1,5 +1,686 @@
 [
  {
+  "id": "BOE-A-2026-25600",
+  "fecha": "2026-12-05",
+  "titulo": "Resolución de 29 de noviembre de 2026, del Ayuntamiento de El Campillo (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de El Campillo",
+  "municipio": "El Campillo",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25600",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-07",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a Medio/a de Gestión Económica, Contratación y Personal",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25595",
+  "fecha": "2026-12-05",
+  "titulo": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Jerez de la Frontera (Cádiz), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Jerez de la Frontera",
+  "municipio": "Jerez de la Frontera",
+  "provincia": "Cádiz",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25595",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-07",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Policía Local, pertenecientes a la escala de Administración Especial, subescala Servicios especiales y clase Policía Local y sus auxiliares",
+    "categoria": "policia_bomberos",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 43
+   },
+   {
+    "nombre": "Policía Local, pertenecientes a la escala de Administración Especial, subescala Servicios especiales y clase Policía Local y sus auxiliares",
+    "categoria": "policia_bomberos",
+    "sistema": "concurso",
+    "acceso": "movilidad",
+    "personal": "funcionario",
+    "numero": 9
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25526",
+  "fecha": "2026-12-04",
+  "titulo": "Resolución de 30 de noviembre de 2026, del Ayuntamiento de Serón (Almería), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Serón",
+  "municipio": "Serón",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25526",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-07",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliar Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25429",
+  "fecha": "2026-12-03",
+  "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Bedmar y Garcíez (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Bedmar y Garcíez",
+  "municipio": "Bedmar y Garcíez",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25429",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-05",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Policía Local",
+    "categoria": "policia_bomberos",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25427",
+  "fecha": "2026-12-03",
+  "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Cártama (Málaga), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Cártama",
+  "municipio": "Cártama",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25427",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-05",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Ingeniero/a Técnico/a Industrial, especialidad en Electricidad",
+    "categoria": "tecnico",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25422",
+  "fecha": "2026-12-03",
+  "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Almuñécar (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Almuñécar",
+  "municipio": "Almuñécar",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25422",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-05",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Trabajador/a Social",
+    "categoria": "social_educacion",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25418",
+  "fecha": "2026-12-03",
+  "titulo": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Alcalá del Valle (Cádiz), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Alcalá del Valle",
+  "municipio": "Alcalá del Valle",
+  "provincia": "Cádiz",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25418",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-05",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25417",
+  "fecha": "2026-12-03",
+  "titulo": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Alcalá de los Gazules (Cádiz), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Alcalá de los Gazules",
+  "municipio": "Alcalá de los Gazules",
+  "provincia": "Cádiz",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25417",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-05",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a de Administración General",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25329",
+  "fecha": "2026-12-02",
+  "titulo": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Mijas (Málaga), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Mijas",
+  "municipio": "Mijas",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25329",
+  "plazo_dias": 10,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-17",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a de Patrimonio Histórico",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25317",
+  "fecha": "2026-12-02",
+  "titulo": "Resolución de 26 de noviembre de 2026, del Ayuntamiento de Balanegra (Almería), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Balanegra",
+  "municipio": "Balanegra",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25317",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-04",
+  "clasificado": false,
+  "tipo_anuncio": null,
+  "plazas": [],
+  "error": "plazas.0.nombre: Value error, la plaza 'Operario/a de servicios multiples' no aparece en el texto del anuncio; plazas.1.nombre: Value error, la plaza 'Operario/a de limpieza viaria' no aparece en el texto del anuncio; plazas.0.nombre: Value error, la plaza 'Operario/a de servicios multiples' no aparece en el texto del anuncio; plazas.1.nombre: Value error, la plaza 'Operario/a de limpieza viaria' no aparece en el texto del anuncio",
+  "intentos": 1
+ },
+ {
+  "id": "BOE-A-2026-25312",
+  "fecha": "2026-12-02",
+  "titulo": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Loja (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Loja",
+  "municipio": "Loja",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25312",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-04",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Arquitecto/a Técnico/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25267",
+  "fecha": "2026-12-01",
+  "titulo": "Resolución de 25 de noviembre de 2026, del Ayuntamiento de Higuera de la Sierra (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Higuera de la Sierra",
+  "municipio": "Higuera de la Sierra",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25267",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-31",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliar Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25148",
+  "fecha": "2026-11-30",
+  "titulo": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de El Viso del Alcor (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de El Viso del Alcor",
+  "municipio": "El Viso del Alcor",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25148",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-30",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a Administración General",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 2
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25054",
+  "fecha": "2026-11-28",
+  "titulo": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de Almuñécar (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Almuñécar",
+  "municipio": "Almuñécar",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25054",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-29",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Ingeniero/a Técnico/a Industrial",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25052",
+  "fecha": "2026-11-28",
+  "titulo": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de Ronda (Málaga), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Ronda",
+  "municipio": "Ronda",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25052",
+  "plazo_dias": 10,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-14",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de conserje de la plantilla de personal laboral fijo",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25048",
+  "fecha": "2026-11-28",
+  "titulo": "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Constantina (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Constantina",
+  "municipio": "Constantina",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25048",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-29",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliar Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 2
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24972",
+  "fecha": "2026-11-27",
+  "titulo": "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Lucena (Córdoba), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Lucena",
+  "municipio": "Lucena",
+  "provincia": "Córdoba",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24972",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-29",
+  "clasificado": true,
+  "tipo_anuncio": "modificacion",
+  "plazas": []
+ },
+ {
+  "id": "BOE-A-2026-24961",
+  "fecha": "2026-11-27",
+  "titulo": "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Estepona (Málaga), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Estepona",
+  "municipio": "Estepona",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24961",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-29",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial Policía Local",
+    "categoria": "policia_bomberos",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 4
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24866",
+  "fecha": "2026-11-26",
+  "titulo": "Resolución de 20 de noviembre de 2026, del Ayuntamiento de El Ejido (Almería), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de El Ejido",
+  "municipio": "El Ejido",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24866",
+  "plazo_dias": 20,
+  "plazo_tipo": "naturales",
+  "fin_plazo_estimado": "2026-12-16",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 10
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24864",
+  "fecha": "2026-11-26",
+  "titulo": "Resolución de 20 de noviembre de 2026, del Ayuntamiento de El Ejido (Almería), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de El Ejido",
+  "municipio": "El Ejido",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24864",
+  "plazo_dias": 20,
+  "plazo_tipo": "naturales",
+  "fin_plazo_estimado": "2026-12-16",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Monitor/a",
+    "categoria": "social_educacion",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 2
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24862",
+  "fecha": "2026-11-26",
+  "titulo": "Resolución de 20 de noviembre de 2026, del Ayuntamiento de El Ejido (Almería), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de El Ejido",
+  "municipio": "El Ejido",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24862",
+  "plazo_dias": 20,
+  "plazo_tipo": "naturales",
+  "fin_plazo_estimado": "2026-12-16",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Ingeniero/a Caminos Canales y Puertos",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24860",
+  "fecha": "2026-11-26",
+  "titulo": "Resolución de 20 de noviembre de 2026, del Ayuntamiento de Aljaraque (Huelva), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Aljaraque",
+  "municipio": "Aljaraque",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24860",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-28",
+  "clasificado": false,
+  "tipo_anuncio": null,
+  "plazas": [],
+  "error": "plazas.2.nombre: Value error, la plaza 'Administrativo/a para el Departamento de Catastro, perteneciente a la escala de Administración General, subescala Administrativa' no aparece en el texto del anuncio; plazas.2.nombre: Value error, la plaza 'Administrativo/a para el Departamento de Catastro' no aparece en el texto del anuncio",
+  "intentos": 1
+ },
+ {
+  "id": "BOE-A-2026-24766",
+  "fecha": "2026-11-25",
+  "titulo": "Resolución de 20 de noviembre de 2026, del Ayuntamiento de Atarfe (Granada), de corrección de errores de la de 12 de noviembre de 2026, referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Atarfe",
+  "municipio": "Atarfe",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24766",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-24",
+  "clasificado": true,
+  "tipo_anuncio": "modificacion",
+  "plazas": [
+   {
+    "nombre": "varias plazas",
+    "categoria": "otra",
+    "sistema": "concurso_oposicion",
+    "acceso": "no_consta",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24763",
+  "fecha": "2026-11-25",
+  "titulo": "Resolución de 19 de noviembre de 2026, del Ayuntamiento de Balanegra (Almería), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Balanegra",
+  "municipio": "Balanegra",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24763",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-24",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Agente de innovación tecnológica",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24668",
+  "fecha": "2026-11-24",
+  "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Alcalá de Guadaíra (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Alcalá de Guadaíra",
+  "municipio": "Alcalá de Guadaíra",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24668",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-23",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial Primera Mantenimiento",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24665",
+  "fecha": "2026-11-24",
+  "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Cuevas del Campo (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Cuevas del Campo",
+  "municipio": "Cuevas del Campo",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24665",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-23",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Técnico/a Inclusión Social",
+    "categoria": "social_educacion",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24664",
+  "fecha": "2026-11-24",
+  "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Monachil (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Monachil",
+  "municipio": "Monachil",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24664",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-23",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a Medio/a de Servicios",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24661",
+  "fecha": "2026-11-24",
+  "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Abrucena (Almería), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Abrucena",
+  "municipio": "Abrucena",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24661",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-23",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-24650",
+  "fecha": "2026-11-24",
+  "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Estepona (Málaga), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Estepona",
+  "municipio": "Estepona",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24650",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-23",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Subinspector o Subinspectora",
+    "categoria": "policia_bomberos",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-24648",
   "fecha": "2026-11-24",
   "titulo": "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Villamartín (Cádiz), referente a la convocatoria para proveer una plaza.",
