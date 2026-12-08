@@ -1,5 +1,125 @@
 [
  {
+  "id": "BOE-A-2026-25789",
+  "fecha": "2026-12-08",
+  "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Almonaster la Real",
+  "municipio": "Almonaster la Real",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25789",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-08",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Técnico/a en Electricidad y Automatismos Conductor/a",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "no_consta",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25784",
+  "fecha": "2026-12-08",
+  "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Posadas (Córdoba), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Posadas",
+  "municipio": "Posadas",
+  "provincia": "Córdoba",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25784",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-08",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Operario/a de Máquina Barredora",
+    "categoria": "tecnico",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25783",
+  "fecha": "2026-12-08",
+  "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Almonaster la Real",
+  "municipio": "Almonaster la Real",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25783",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-08",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Técnico/a de Taller de Automoción y Mantenimiento conductor/a",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25782",
+  "fecha": "2026-12-08",
+  "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Almonaster la Real",
+  "municipio": "Almonaster la Real",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25782",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-08",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Fontanero/a, Sepulturero/a y Servicios Múltiples",
+    "categoria": "tecnico",
+    "sistema": "concurso",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25772",
+  "fecha": "2026-12-08",
+  "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Lora del Río (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Lora del Río",
+  "municipio": "Lora del Río",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25772",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-08",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Peón/a de Limpieza Viaria",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 3
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-25691",
   "fecha": "2026-12-07",
   "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Torres de Albánchez (Jaén), referente a la convocatoria para proveer varias plazas.",
@@ -206,7 +326,7 @@
   "tipo_anuncio": null,
   "plazas": [],
   "error": "plazas.0.nombre: Value error, la plaza 'plaza de' no aparece en el texto del anuncio; plazas.0.nombre: Value error, la plaza 'plaza de' no aparece en el texto del anuncio",
-  "intentos": 1
+  "intentos": 2
  },
  {
   "id": "BOE-A-2026-25666",
@@ -758,7 +878,7 @@
   "tipo_anuncio": null,
   "plazas": [],
   "error": "plazas.2.nombre: Value error, la plaza 'Administrativo/a para el Departamento de Catastro, perteneciente a la escala de Administración General, subescala Administrativa' no aparece en el texto del anuncio; plazas.4.nombre: Value error, la plaza 'Administrativo/a para el Departamento de Festejos, perteneciente a la escala de Administración General, subescala Administrativa' no aparece en el texto del anuncio; plazas.6.nombre: Value error, la plaza 'Administrativo/a para el Departamento de Padrón ",
-  "intentos": 2
+  "intentos": 3
  },
  {
   "id": "BOE-A-2026-24766",
