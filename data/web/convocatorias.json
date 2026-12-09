@@ -1,5 +1,173 @@
 [
  {
+  "id": "BOE-A-2026-25882",
+  "fecha": "2026-12-09",
+  "titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de El Coronil (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de El Coronil",
+  "municipio": "El Coronil",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25882",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Administrativo/a del área de Intervención",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25875",
+  "fecha": "2026-12-09",
+  "titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Almuñécar (Granada), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Almuñécar",
+  "municipio": "Almuñécar",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25875",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial de primera de Jardinería",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25872",
+  "fecha": "2026-12-09",
+  "titulo": "Resolución de 3 de diciembre de 2026, de la Mancomunidad Islantilla (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Mancomunidad Islantilla",
+  "municipio": null,
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25872",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a Superior de Música",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "no_consta",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25870",
+  "fecha": "2026-12-09",
+  "titulo": "Resolución de 3 de diciembre de 2026, de la Mancomunidad Islantilla (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Mancomunidad Islantilla",
+  "municipio": null,
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25870",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Jefatura de Unidad Administrativa",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25867",
+  "fecha": "2026-12-09",
+  "titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Alcolea (Almería), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Alcolea",
+  "municipio": "Alcolea",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25867",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Educador/a de Escuela Infantil",
+    "categoria": "social_educacion",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25862",
+  "fecha": "2026-12-09",
+  "titulo": "Resolución de 3 de diciembre de 2026, de la Mancomunidad Islantilla (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Mancomunidad Islantilla",
+  "municipio": null,
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25862",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Ordenanza/Auxiliar Administrativo",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "no_consta",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25857",
+  "fecha": "2026-12-09",
+  "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Arjona (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Arjona",
+  "municipio": "Arjona",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25857",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-11",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Psicólogo/a",
+    "categoria": "social_educacion",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-25789",
   "fecha": "2026-12-08",
   "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Almonaster la Real (Huelva), referente a la convocatoria para proveer una plaza.",
@@ -326,7 +494,7 @@
   "tipo_anuncio": null,
   "plazas": [],
   "error": "plazas.0.nombre: Value error, la plaza 'plaza de' no aparece en el texto del anuncio; plazas.0.nombre: Value error, la plaza 'plaza de' no aparece en el texto del anuncio",
-  "intentos": 2
+  "intentos": 3
  },
  {
   "id": "BOE-A-2026-25666",
