@@ -1,5 +1,109 @@
 [
  {
+  "id": "BOE-A-2026-25960",
+  "fecha": "2026-12-10",
+  "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de San Nicolás del Puerto (Sevilla), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de San Nicolás del Puerto",
+  "municipio": "San Nicolás del Puerto",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25960",
+  "plazo_dias": 10,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2026-12-24",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Peón/a de mantenimiento-oficios múltiples",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 2
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25957",
+  "fecha": "2026-12-10",
+  "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Vera (Almería), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Vera",
+  "municipio": "Vera",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25957",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-12",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a de Contratación y Patrimonio",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Técnico/a Contabilidad y Presupuestos",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25955",
+  "fecha": "2026-12-10",
+  "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Andújar (Jaén), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Andújar",
+  "municipio": "Andújar",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25955",
+  "plazo_dias": 20,
+  "plazo_tipo": "naturales",
+  "fin_plazo_estimado": "2026-12-30",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial/a de primera Electricista",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 4
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-25952",
+  "fecha": "2026-12-10",
+  "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Puente Genil (Córdoba), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Puente Genil",
+  "municipio": "Puente Genil",
+  "provincia": "Córdoba",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25952",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-12",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliar Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 7
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-25882",
   "fecha": "2026-12-09",
   "titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de El Coronil (Sevilla), referente a la convocatoria para proveer una plaza.",
