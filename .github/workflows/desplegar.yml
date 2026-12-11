@@ -1,0 +1,55 @@
+name: Desplegar web
+
+# Publica la web en GitHub Pages (https://yucsan.github.io/Clasificador_trabajos_V2_React/).
+# Los commits de datos que hace "Actualizar convocatorias" con GITHUB_TOKEN no lanzan otros
+# workflows por push, así que también se despliega cuando ese workflow termina.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Actualizar convocatorias"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main  # en workflow_run, coger el último commit (con los datos nuevos)
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - name: Build (TypeScript + Vite)
+        run: npm run build
+        env:
+          BASE_PATH: /Clasificador_trabajos_V2_React/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
