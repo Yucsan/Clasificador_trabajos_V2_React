@@ -1,5 +1,29 @@
 [
  {
+  "id": "BOE-A-2026-26063",
+  "fecha": "2026-12-11",
+  "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Cortes de la Frontera (Málaga), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Cortes de la Frontera",
+  "municipio": "Cortes de la Frontera",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26063",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-13",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Operario/a de servicios múltiples",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 2
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-25960",
   "fecha": "2026-12-10",
   "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de San Nicolás del Puerto (Sevilla), referente a la convocatoria para proveer varias plazas.",
