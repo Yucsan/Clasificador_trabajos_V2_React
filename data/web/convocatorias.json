@@ -1,5 +1,165 @@
 [
  {
+  "id": "BOE-A-2026-26139",
+  "fecha": "2026-12-12",
+  "titulo": "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Mancomunidad de Islantilla",
+  "municipio": null,
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26139",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-13",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliares Administrativos/as",
+    "categoria": "administrativo",
+    "sistema": "concurso",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 4
+   },
+   {
+    "nombre": "Coordinador/a de Mantenimiento y Obras",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26138",
+  "fecha": "2026-12-12",
+  "titulo": "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Mancomunidad de Islantilla",
+  "municipio": null,
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26138",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-13",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a Especialista (Dirección Festival de Cine)",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26137",
+  "fecha": "2026-12-12",
+  "titulo": "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Mancomunidad de Islantilla",
+  "municipio": null,
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26137",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-13",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Limpiador/a de Edificios Públicos",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26136",
+  "fecha": "2026-12-12",
+  "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Motril (Granada), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Motril",
+  "municipio": "Motril",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26136",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-13",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Bombero/a",
+    "categoria": "policia_bomberos",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 6
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26135",
+  "fecha": "2026-12-12",
+  "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Motril (Granada), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Motril",
+  "municipio": "Motril",
+  "provincia": "Granada",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26135",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-13",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial/a de Aguas",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Intendente/a de Policía Local",
+    "categoria": "policia_bomberos",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Inspector/a de Policía Local",
+    "categoria": "policia_bomberos",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Oficial/a de Policía Local",
+    "categoria": "policia_bomberos",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Técnico/a Superior de Administración",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26063",
   "fecha": "2026-12-11",
   "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Cortes de la Frontera (Málaga), referente a la convocatoria para proveer varias plazas.",
