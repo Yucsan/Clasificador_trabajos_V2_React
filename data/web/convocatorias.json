@@ -1,5 +1,61 @@
 [
  {
+  "id": "BOE-A-2026-26208",
+  "fecha": "2026-12-14",
+  "titulo": "Resolución de 6 de diciembre de 2026, del Ayuntamiento de Alcalá del Valle (Cádiz), de corrección de errores de la de 26 de noviembre de 2026, referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Alcalá del Valle",
+  "municipio": "Alcalá del Valle",
+  "provincia": "Cádiz",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26208",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-14",
+  "clasificado": true,
+  "tipo_anuncio": "modificacion",
+  "plazas": [
+   {
+    "nombre": "una",
+    "categoria": "otra",
+    "sistema": "concurso_oposicion",
+    "acceso": "no_consta",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26195",
+  "fecha": "2026-12-14",
+  "titulo": "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Mancomunidad de Islantilla",
+  "municipio": null,
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26195",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-14",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliar Administrativo/a de Registro y Atención al Público",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "Oficial de Primera de Mantenimiento",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26139",
   "fecha": "2026-12-12",
   "titulo": "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer varias plazas.",
