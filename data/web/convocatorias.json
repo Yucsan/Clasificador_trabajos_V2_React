@@ -1,5 +1,77 @@
 [
  {
+  "id": "BOE-A-2026-26301",
+  "fecha": "2026-12-15",
+  "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Tomares (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Tomares",
+  "municipio": "Tomares",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26301",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-15",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a de Gestión en Contratación",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26300",
+  "fecha": "2026-12-15",
+  "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Vilches (Jaén), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Vilches",
+  "municipio": "Vilches",
+  "provincia": "Jaén",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26300",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-15",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a Superior de Administración y Finanzas",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26296",
+  "fecha": "2026-12-15",
+  "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Las Navas de la Concepción (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Las Navas de la Concepción",
+  "municipio": "Las Navas de la Concepción",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26296",
+  "plazo_dias": 15,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-08",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliar Administrativo/a",
+    "categoria": "administrativo",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26208",
   "fecha": "2026-12-14",
   "titulo": "Resolución de 6 de diciembre de 2026, del Ayuntamiento de Alcalá del Valle (Cádiz), de corrección de errores de la de 26 de noviembre de 2026, referente a la convocatoria para proveer una plaza.",
