@@ -1,5 +1,29 @@
 [
  {
+  "id": "BOE-A-2026-26402",
+  "fecha": "2026-12-16",
+  "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Álora (Málaga), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Álora",
+  "municipio": "Álora",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26402",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-18",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Técnico/a de Administración Especial",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26301",
   "fecha": "2026-12-15",
   "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Tomares (Sevilla), referente a la convocatoria para proveer una plaza.",
