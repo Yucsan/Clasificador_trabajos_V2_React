@@ -3,11 +3,7 @@
 [![CI](https://github.com/Yucsan/Clasificador_trabajos_V2_React/actions/workflows/ci.yml/badge.svg)](https://github.com/Yucsan/Clasificador_trabajos_V2_React/actions/workflows/ci.yml)
 [![Actualizar convocatorias](https://github.com/Yucsan/Clasificador_trabajos_V2_React/actions/workflows/actualizar.yml/badge.svg)](https://github.com/Yucsan/Clasificador_trabajos_V2_React/actions/workflows/actualizar.yml)
 
-> **EN:** A free web app listing public-sector job openings from Andalusian local governments. Every day a
-> GitHub Actions job downloads new announcements from the Spanish Official Gazette (BOE) open-data API,
-> extracts each position with a local LLM (Ollama + Qwen2.5 3B on the runner's CPU: no GPU, no paid API),
-> validates it with Pydantic guardrails, adds rule-based fields (municipality, deadline) and commits the
-> data. A React + TypeScript front end filters it by province, job type, open/internal access and deadline.
+**[Read this README in English](README.en.md)**
 
 Una web gratuita para buscar plazas de empleo público de ayuntamientos y entidades locales de Andalucía
 **plaza por plaza**, con filtros de provincia, municipio, tipo de plaza, turno libre y plazo abierto.
