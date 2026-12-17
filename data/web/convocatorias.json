@@ -1,5 +1,125 @@
 [
  {
+  "id": "BOE-A-2026-26453",
+  "fecha": "2026-12-17",
+  "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Aracena (Huelva), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Aracena",
+  "municipio": "Aracena",
+  "provincia": "Huelva",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26453",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-19",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de Administrativo/a Intervención Tesorería",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "plaza de Arquitecto/a Técnico/a",
+    "categoria": "tecnico",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "plaza de Administrativo/a Personal",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   },
+   {
+    "nombre": "plaza de Administrativo/a Tesorería",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "promocion_interna",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26452",
+  "fecha": "2026-12-17",
+  "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Algarrobo (Málaga), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Algarrobo",
+  "municipio": "Algarrobo",
+  "provincia": "Málaga",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26452",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-19",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "plaza de peón/a de servicios varios",
+    "categoria": "peon_limpieza_subalterno",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26448",
+  "fecha": "2026-12-17",
+  "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Gines (Sevilla), referente a la convocatoria para proveer una plaza.",
+  "organismo": "Ayuntamiento de Gines",
+  "municipio": "Gines",
+  "provincia": "Sevilla",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26448",
+  "plazo_dias": 10,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-04",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Auxiliar Administrativo/a (Intervención)",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "funcionario",
+    "numero": 1
+   }
+  ]
+ },
+ {
+  "id": "BOE-A-2026-26445",
+  "fecha": "2026-12-17",
+  "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Roquetas de Mar (Almería), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Roquetas de Mar",
+  "municipio": "Roquetas de Mar",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26445",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-19",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Oficial/a de Electricidad",
+    "categoria": "oficios_mantenimiento",
+    "sistema": "oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 2
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26402",
   "fecha": "2026-12-16",
   "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Álora (Málaga), referente a la convocatoria para proveer una plaza.",
