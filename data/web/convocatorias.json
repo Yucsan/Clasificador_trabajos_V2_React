@@ -1,5 +1,37 @@
 [
  {
+  "id": "BOE-A-2026-26523",
+  "fecha": "2026-12-18",
+  "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Castro de Filabres (Almería), referente a la convocatoria para proveer varias plazas.",
+  "organismo": "Ayuntamiento de Castro de Filabres",
+  "municipio": "Castro de Filabres",
+  "provincia": "Almería",
+  "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26523",
+  "plazo_dias": 20,
+  "plazo_tipo": "hábiles",
+  "fin_plazo_estimado": "2027-01-20",
+  "clasificado": true,
+  "tipo_anuncio": "convocatoria",
+  "plazas": [
+   {
+    "nombre": "Promotor/a cultural y deportivo/a-Apoyo administrativo de la plantilla de personal laboral fijo",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   },
+   {
+    "nombre": "Operario/a de servicios múltiples de la plantilla de personal laboral fijo",
+    "categoria": "administrativo",
+    "sistema": "concurso_oposicion",
+    "acceso": "libre",
+    "personal": "laboral",
+    "numero": 1
+   }
+  ]
+ },
+ {
   "id": "BOE-A-2026-26453",
   "fecha": "2026-12-17",
   "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Aracena (Huelva), referente a la convocatoria para proveer varias plazas.",
